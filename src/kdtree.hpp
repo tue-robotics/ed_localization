@@ -1,11 +1,11 @@
-#ifndef ED_LOCALIZATION_KDTREE_H_
-#define ED_LOCALIZATION_KDTREE_H_
+#ifndef ED_LOCALIZATION_KDTREE_HPP_
+#define ED_LOCALIZATION_KDTREE_HPP_
 
 #include <array>
 #include <memory>
 #include <vector>
 
-#include <geolib/math_types.h>
+#include <geolib/math_types.hpp>
 
 struct KDTreeNode
 {
@@ -138,4 +138,4 @@ private:
     unsigned int leaf_count_;
 };
 
-#endif // ED_LOCALIZATION_KDTREE_H_
+#endif // ED_LOCALIZATION_KDTREE_HPP_

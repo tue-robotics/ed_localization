@@ -1,10 +1,10 @@
-#ifndef ED_TF_LOCALIZATION_PLUGIN_H_
-#define ED_TF_LOCALIZATION_PLUGIN_H_
+#ifndef ED_TF_LOCALIZATION_PLUGIN_HPP_
+#define ED_TF_LOCALIZATION_PLUGIN_HPP_
 
-#include <ed/plugin.h>
+#include <ed/plugin.hpp>
 
-#include <geolib/datatypes.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <geolib/datatypes.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 
 #include <memory>
 

@@ -1,11 +1,11 @@
-#ifndef ED_LOCALIZATION_PARTICLE_FILTER_H_
-#define ED_LOCALIZATION_PARTICLE_FILTER_H_
+#ifndef ED_LOCALIZATION_PARTICLE_FILTER_HPP_
+#define ED_LOCALIZATION_PARTICLE_FILTER_HPP_
 
-#include "kdtree.h"
+#include "kdtree.hpp"
 
-#include <geolib/datatypes.h>
+#include <geolib/datatypes.hpp>
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <vector>
 

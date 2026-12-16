@@ -1,16 +1,16 @@
-#include "localization_tf_plugin.h"
+#include "localization_tf_plugin.hpp"
 
-#include <ed/plugin.h>
-#include <ed/update_request.h>
-#include <ed/world_model.h>
+#include <ed/plugin.hpp>
+#include <ed/update_request.hpp>
+#include <ed/world_model.hpp>
 
-#include <geolib/datatypes.h>
-#include <geolib/ros/msg_conversions.h>
+#include <geolib/datatypes.hpp>
+#include <geolib/ros/msg_conversions.hpp>
 
 #include <rclcpp/logging.hpp>
 #include <tf2/exceptions.hpp>
 #include <tf2/time.hpp>
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <geometry_msgs/msg/transform_stamped.hpp>
 

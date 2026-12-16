@@ -1,18 +1,18 @@
-#include "localization_plugin.h"
+#include "localization_plugin.hpp"
 
-#include "particle_filter.h"
+#include "particle_filter.hpp"
 
-#include <ed/entity.h>
-#include <ed/plugin.h>
-#include <ed/update_request.h>
-#include <ed/world_model.h>
+#include <ed/entity.hpp>
+#include <ed/plugin.hpp>
+#include <ed/update_request.hpp>
+#include <ed/world_model.hpp>
 
-#include <geolib/Box.h>
-#include <geolib/datatypes.h>
-#include <geolib/math_types.h>
-#include <geolib/ros/msg_conversions.h>
-#include <geolib/ros/tf2_conversions.h>
-#include <geolib/Shape.h>
+#include <geolib/Box.hpp>
+#include <geolib/datatypes.hpp>
+#include <geolib/math_types.hpp>
+#include <geolib/ros/msg_conversions.hpp>
+#include <geolib/ros/tf2_conversions.hpp>
+#include <geolib/Shape.hpp>
 
 #include <opencv2/core/hal/interface.h>
 #include <opencv2/core/mat.hpp>
@@ -33,8 +33,8 @@
 #include <tf2_geometry_msgs/tf2_geometry_msgs.hpp> // IWYU pragma: keep
 // tf2_ros::TransformBroadcaster must be complete for the unique_ptr member.
 #include <tf2_ros/transform_broadcaster.h> // IWYU pragma: keep
-#include <tue/config/configuration.h>
-#include <tue/config/types.h>
+#include <tue/config/configuration.hpp>
+#include <tue/config/types.hpp>
 
 #include <geometry_msgs/msg/pose_array.hpp>
 #include <geometry_msgs/msg/pose_with_covariance_stamped.hpp>

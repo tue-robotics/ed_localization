@@ -34,9 +34,9 @@ find_package(OpenCV REQUIRED)
 
 add_library(${PROJECT_NAME}_pf SHARED
   src/kdtree.cpp
-  src/kdtree.h
+  src/kdtree.hpp
   src/particle_filter.cpp
-  src/particle_filter.h
+  src/particle_filter.hpp
 )
 target_link_libraries(${PROJECT_NAME}_pf PUBLIC
   geolib2::geolib
@@ -50,13 +50,13 @@ target_link_libraries(${PROJECT_NAME}_pf PUBLIC
 
 add_library(${PROJECT_NAME}_odom SHARED
   src/odom_model.cpp
-  src/odom_model.h
+  src/odom_model.hpp
 )
 target_link_libraries(${PROJECT_NAME}_odom PUBLIC ${PROJECT_NAME}_pf)
 
 add_library(${PROJECT_NAME}_laser SHARED
   src/laser_model.cpp
-  src/laser_model.h
+  src/laser_model.hpp
 )
 target_link_libraries(${PROJECT_NAME}_laser PUBLIC
   ${PROJECT_NAME}_pf
@@ -70,7 +70,7 @@ target_link_libraries(${PROJECT_NAME}_laser PUBLIC
 
 add_library(${PROJECT_NAME}_plugin SHARED
   src/localization_plugin.cpp
-  src/localization_plugin.h
+  src/localization_plugin.hpp
 )
 target_link_libraries(${PROJECT_NAME}_plugin PUBLIC
   ${PROJECT_NAME}_laser
@@ -91,7 +91,7 @@ target_link_libraries(${PROJECT_NAME}_plugin PRIVATE ${OpenCV_LIBRARIES})
 
 add_library(${PROJECT_NAME}_tf_plugin SHARED
   src/localization_tf_plugin.cpp
-  src/localization_tf_plugin.h
+  src/localization_tf_plugin.hpp
 )
 target_link_libraries(${PROJECT_NAME}_tf_plugin PUBLIC
   ed::ed_core

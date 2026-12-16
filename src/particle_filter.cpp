@@ -1,13 +1,13 @@
-#include "particle_filter.h"
+#include "particle_filter.hpp"
 
-#include "kdtree.h"
+#include "kdtree.hpp"
 
-#include <geolib/math_types.h>
+#include <geolib/math_types.hpp>
 
 #include <rclcpp/logger.hpp>
 #include <rclcpp/logging.hpp>
-#include <tue/config/configuration.h>
-#include <tue/config/types.h>
+#include <tue/config/configuration.hpp>
+#include <tue/config/types.hpp>
 
 #include <algorithm>
 #include <array>

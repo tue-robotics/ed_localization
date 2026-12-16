@@ -1,11 +1,11 @@
-#ifndef ED_LOCALIZATION_ODOM_MODEL_H_
-#define ED_LOCALIZATION_ODOM_MODEL_H_
+#ifndef ED_LOCALIZATION_ODOM_MODEL_HPP_
+#define ED_LOCALIZATION_ODOM_MODEL_HPP_
 
-#include "particle_filter.h"
-#include <geolib/datatypes.h>
-#include <geolib/math_types.h>
+#include "particle_filter.hpp"
+#include <geolib/datatypes.hpp>
+#include <geolib/math_types.hpp>
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 class OdomModel
 {
