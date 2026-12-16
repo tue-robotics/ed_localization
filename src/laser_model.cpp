@@ -1,17 +1,17 @@
-#include "laser_model.h"
+#include "laser_model.hpp"
 
-#include "particle_filter.h"
+#include "particle_filter.hpp"
 
-#include <ed/entity.h>
-#include <ed/world_model.h>
+#include <ed/entity.hpp>
+#include <ed/world_model.hpp>
 
-#include <geolib/datatypes.h>
-#include <geolib/math_types.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <geolib/datatypes.hpp>
+#include <geolib/math_types.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 // geo::Shape must be complete for e->visual()->getMesh(); include-cleaner does not see this.
-#include <geolib/Shape.h> // IWYU pragma: keep
+#include <geolib/Shape.hpp> // IWYU pragma: keep
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <sensor_msgs/msg/laser_scan.hpp>
 

@@ -1,6 +1,6 @@
-#include "kdtree.h"
+#include "kdtree.hpp"
 
-#include <geolib/math_types.h>
+#include <geolib/math_types.hpp>
 
 #include <array>
 #include <cmath>

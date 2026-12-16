@@ -1,10 +1,10 @@
-#include "odom_model.h"
+#include "odom_model.hpp"
 
-#include "particle_filter.h"
+#include "particle_filter.hpp"
 
-#include <geolib/math_types.h>
+#include <geolib/math_types.hpp>
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <cmath>
 // drand48() is POSIX, declared by <stdlib.h>; <cstdlib> only guarantees the ISO C subset.

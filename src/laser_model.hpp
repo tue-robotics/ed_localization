@@ -1,10 +1,10 @@
-#ifndef ED_LOCALIZATION_LASER_MODEL_H_
-#define ED_LOCALIZATION_LASER_MODEL_H_
+#ifndef ED_LOCALIZATION_LASER_MODEL_HPP_
+#define ED_LOCALIZATION_LASER_MODEL_HPP_
 
-#include <ed/types.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <ed/types.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <sensor_msgs/msg/laser_scan.hpp>
 

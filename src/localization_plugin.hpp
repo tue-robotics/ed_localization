@@ -1,10 +1,10 @@
-#ifndef ED_LOCALIZATION_PLUGIN_H_
-#define ED_LOCALIZATION_PLUGIN_H_
+#ifndef ED_LOCALIZATION_PLUGIN_HPP_
+#define ED_LOCALIZATION_PLUGIN_HPP_
 
-#include <ed/plugin.h>
+#include <ed/plugin.hpp>
 
-#include <geolib/datatypes.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <geolib/datatypes.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 
 // ROS
 #include <rclcpp/rclcpp.hpp>
@@ -20,9 +20,9 @@
 #include <tf2/transform_datatypes.hpp>
 
 // MODELS
-#include "laser_model.h"
-#include "odom_model.h"
-#include "particle_filter.h"
+#include "laser_model.hpp"
+#include "odom_model.hpp"
+#include "particle_filter.hpp"
 
 #include <filesystem>
 #include <functional>
